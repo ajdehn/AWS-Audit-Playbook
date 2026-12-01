@@ -13,8 +13,8 @@
 3. Perform the following steps for each multi-region trail (`IsMultiRegionTrail` property is set to `true`):
     - Obtain the trail's logging status by calling the [`get_trail_status()`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudtrail/client/get_trail_status.html) Boto3 method.
     - Save the trail's logging status: [cloudtrail/trails/[trail_name]/trail_status.json](../../../evidence_library/aws/audit_evidence/cloudtrail/trails/example-trail/trail_status.json).
-    - Inspect the trail's logging status to determine whether the `IsLogging` property is set to `true`.
-4. This monitoring test is considered passing when **at least one** multi-region trail has logging enabled. If no such trail exists, note an exception.
+    - Inspect the trail's logging status to determine whether the `IsLogging` property is set to `true` for 
+4. This monitoring test is considered passing when **at least one** multi-region trail has logging enabled.
  
 ### Remediation Guidance
 
