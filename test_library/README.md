@@ -1,3 +1,3 @@
 # Resources
 
-- [AWS Test Library](/aws)
+- [AWS Test Library](aws)
