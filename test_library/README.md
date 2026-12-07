@@ -2,4 +2,4 @@
 
 - [AWS Test Library](aws)
 - [GitHub Test Library](github)
-- [Google Workspace](google_workspace)
+- [Google Workspace Test Library](google_workspace)
