@@ -10,7 +10,7 @@
 ### Test Procedures
 
 1. Obtain a list of Google users by calling the [users.list](https://developers.google.com/workspace/admin/directory/reference/rest/v1/users/list) method.
-2. Save the list of Google users: [admin/users.json](../../../evidence_library/google/audit_evidence/admin/users.json).
+2. Save the list of Google users: admin/users.json.
 3. For each Google user, perform the following:
    - If the user is suspended, no further testing is required.
    - Inspect the `creationTime` property to determine whether the user was created within the configured MFA grace period.
