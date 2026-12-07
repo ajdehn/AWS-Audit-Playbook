@@ -2,7 +2,7 @@
 
 | Test ID | Test Description | Risk Rating |
 | ------------- | ------------- | ------------- |
-| [github-org-001](/test_library/github/github-org-001) | GitHub organization settings require users to enable MFA. | High |
+| [github-org-001](github-org-001) | GitHub organization settings require users to enable MFA. | High |
 | [github-org-002](/test_library/github/github-org-002) | GitHub organization settings prevent members from creating public repositories. | Informational |
 | [github-org-003](/test_library/github/github-org-003) | GitHub organization settings prevent members from creating public pages. | Informational |
 | [github-org-004](/test_library/github/github-org-004) | Organization members cannot delete or transfer repositories. | High |
